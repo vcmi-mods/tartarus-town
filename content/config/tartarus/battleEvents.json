@@ -1,0 +1,13 @@
+{
+	"tasteOfPain": {
+		"implements": "battleEvent",
+		"script": "battleEvent/tasteOfPain",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	}
+}

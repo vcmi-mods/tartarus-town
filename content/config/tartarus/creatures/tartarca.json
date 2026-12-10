@@ -85,26 +85,10 @@
 				"hidden" : true
 			},
 			"combatEvent" : {
-				"type" : "ON_COMBAT_EVENT",
-				"subtype" : "combatEventAfterAttacked",
-				"addInfo" : {
-					"effect" : [
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "CREATURE_DAMAGE",
-								"subtype" : "creatureDamageBoth",
-								"val" : 15,
-								"valueType" : "PERCENT_TO_ALL",
-								"duration" : [
-									"UNTIL_OWN_ATTACK"
-								]
-							}
-						}
-					]
-				},
-				"hidden" : true
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "tasteOfPain",
+				"val": 15,
+				"hidden": true
 			}
 		},
 		"stackExperience" : [
