@@ -101,7 +101,7 @@
 		]
 	},
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"modType" : "Town",
 	"chinese" : {
@@ -134,6 +134,9 @@
 			"translation/russian.json"
 		]
 	},
+	"scripts" : [
+		"config/tartarus/battleEvents.json"
+	],
 	"factions" : [
 		"config/tartarus/town"
 	],

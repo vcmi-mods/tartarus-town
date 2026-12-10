@@ -9,7 +9,7 @@
 		"base" : {
 			"effects" : {
 				"main" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "spell.tartskill1"
@@ -41,7 +41,7 @@
 			"description" : "{Basic Demonic Blood}\n\nBasic Demonic Blood increases all inferno and tartarus creatures' attack and defense points by 1 during battle.",
 			"effects" : {
 				"main" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "spell.tartskill1"
@@ -73,7 +73,7 @@
 			"description" : "{Advanced Demonic Blood}\n\nAdvanced Demonic Blood increases all inferno and tartarus creatures' attack and defense points by 2,speed by 1 during battle.",
 			"effects" : {
 				"main" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "spell.tartskill2"
@@ -105,7 +105,7 @@
 			"description" : "{Expert Demonic Blood}\n\nExpert Demonic Blood increases all inferno and tartarus creatures' attack and defense points by 4,speed by 2 during battle.",
 			"effects" : {
 				"main" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "spell.tartskill3"

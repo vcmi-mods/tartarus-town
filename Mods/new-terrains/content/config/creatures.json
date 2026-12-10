@@ -2,7 +2,7 @@
 	"tartarus-town:tartarc8" : {
 		"abilities" : {
 			"iceBonus2" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
 					"spell" : "spell.tarAbility2"
