@@ -85,10 +85,10 @@
 				"hidden" : true
 			},
 			"combatEvent" : {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "tasteOfPain",
-				"val": 15,
-				"hidden": true
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "tasteOfPain",
+				"val" : 15,
+				"hidden" : true
 			}
 		},
 		"stackExperience" : [
